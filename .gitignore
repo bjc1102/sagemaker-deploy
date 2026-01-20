@@ -1,0 +1,24 @@
+# Environment
+.env
+.env.local
+
+# Claude Code
+.docs/
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Docker / Build scripts
+Dockerfile
+entrypoint.sh
+build.sh
+
+# Data (테스트 이미지 등)
+data/
